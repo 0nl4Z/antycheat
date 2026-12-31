@@ -1,0 +1,14 @@
+name: AntyCheat
+version: 1.0.0
+main: pl.antycheat.AntyCheat
+api-version: '26.3'
+commands:
+  ac:
+    description: Punkty naruszen gracza
+    usage: /ac <gracz>
+    permission: antycheat.admin
+permissions:
+  antycheat.admin:
+    default: op
+  antycheat.bypass:
+    default: false

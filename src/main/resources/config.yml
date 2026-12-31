@@ -1,0 +1,20 @@
+# Po ilu punktach wyrzucic gracza. 0 = nigdy (tylko alerty). Zacznij od 0 i obserwuj.
+kick-od: 0
+# Cofanie i anulowanie podejrzanych akcji
+blokuj: true
+webhook: "https://discord.com/api/webhooks/1588069283743662171/gRRVf9-mYL79DoVA2K4gCJjKt_nxjzkM784-rMIp5wQUfba220WcZrlVcy7TjPg2EtGY"
+# Wylaczanie pojedynczych checkow: false
+checki:
+  speed: true
+  fly: true
+  nofall: true
+  jesus: true
+  timer: true
+  reach: true
+  killaura: true
+  autoclicker: true
+  fastbreak: true
+  nuker: true
+  fastplace: true
+  scaffold: true
+  xray: true
